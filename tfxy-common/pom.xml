@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.tfxyplus</groupId>
+        <artifactId>tfxyplus</artifactId>
+        <version>0.0.1-SNAPSHOT</version>
+    </parent>
+
+    <groupId>com.tfxy</groupId>
+    <artifactId>tfxy-common</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+
+    <name>tfxy-common</name>
+    <description>tfxy-common</description>
+
+    <dependencies>
+
+        <!-- 阿里云OSS SDK：操作阿里云对象存储服务的工具包 -->
+        <!-- 用于文件上传、下载、删除等操作，支持云存储场景（如图片、文档存储） -->
+        <dependency>
+            <groupId>com.aliyun.oss</groupId>
+            <artifactId>aliyun-sdk-oss</artifactId>
+        </dependency>
+
+        <!-- JAXB API：XML绑定规范API -->
+        <!-- 部分第三方库（如阿里云OSS SDK）依赖此API进行XML数据处理，Java 9+需显式引入 -->
+        <dependency>
+            <groupId>javax.xml.bind</groupId>
+            <artifactId>jaxb-api</artifactId>
+        </dependency>
+
+        <!-- Spring Boot JSON启动器：Spring Boot默认的JSON处理依赖 -->
+        <!-- 集成Jackson库，用于HTTP消息转换（如@ResponseBody返回JSON），Spring MVC默认依赖 -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-json</artifactId>
+        </dependency>
+
+        <!-- JJWT（Java JWT）：用于生成和解析JSON Web Token（JWT） -->
+        <!-- 常用于用户身份认证、授权场景，支持令牌签名、过期时间设置等 -->
+        <dependency>
+            <groupId>io.jsonwebtoken</groupId>
+            <artifactId>jjwt</artifactId>
+        </dependency>
+
+        <!-- Spring Boot配置处理器：用于生成配置元数据 -->
+        <!-- 在application.yml/application.properties中配置自定义属性时，提供IDE自动提示功能 -->
+        <!-- optional=true表示不传递给依赖当前模块的项目，仅在当前模块编译时生效 -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-configuration-processor</artifactId>
+            <optional>true</optional>
+        </dependency>
+
+        <!-- Apache Commons Lang：通用工具类库，提供字符串处理、空值判断、集合操作等工具方法 -->
+        <!-- 封装了大量常用功能（如StringUtils、DateUtils），简化开发 -->
+        <dependency>
+            <groupId>commons-lang</groupId>
+            <artifactId>commons-lang</artifactId>
+        </dependency>
+
+        <!--引入Redis依赖-->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-data-redis</artifactId>
+        </dependency>
+
+        <!-- Hutool 工具类库，提供大量常用工具方法（如日期、加密、集合等），简化开发 -->
+        <dependency>
+            <groupId>cn.hutool</groupId>
+            <artifactId>hutool-all</artifactId>
+        </dependency>
+
+        <!-- Apache Commons Lang：通用工具类库，提供字符串、集合等常用操作 -->
+        <dependency>
+            <groupId>commons-lang</groupId>
+            <artifactId>commons-lang</artifactId>
+        </dependency>
+
+        <!-- Knife4j：基于 Swagger 的 API 文档生成工具，支持国产化增强 -->
+        <dependency>
+            <groupId>com.github.xiaoymin</groupId>
+            <artifactId>knife4j-spring-boot-starter</artifactId>
+        </dependency>
+
+        <!--引入lombok依赖-->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+        </dependency>
+        <!--引入mybatis依赖-->
+        <!--引入mybatis-plus依赖 替换 mybatis依赖-->
+        <dependency>
+            <groupId>com.baomidou</groupId>
+            <artifactId>mybatis-plus-boot-starter</artifactId>
+        </dependency>
+        <!--引入sql依赖-->
+        <dependency>
+            <groupId>com.mysql</groupId>
+            <artifactId>mysql-connector-j</artifactId>
+        </dependency>
+
+        <!-- Spring Boot 核心启动器：包含Spring核心功能、自动配置等基础依赖 -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter</artifactId>
+        </dependency>
+
+    </dependencies>
+</project>

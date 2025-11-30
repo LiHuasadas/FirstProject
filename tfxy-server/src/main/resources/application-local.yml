@@ -1,0 +1,48 @@
+tfxy:
+  langchain4j:
+    community:
+      redis:
+        host: localhost
+        port: 6378
+
+    open-ai:
+      chat-model: #大模型
+        api-key: ${API-KEY}
+        base-url: https://dashscope.aliyuncs.com/compatible-mode/v1
+        model-name: qwen-plus
+        log-requests: true
+        log-responses: true
+
+      streaming-chat-model: #流式调用
+        api-key: ${API-KEY}
+        base-url: https://dashscope.aliyuncs.com/compatible-mode/v1
+        model-name: qwen-plus
+        log-requests: true
+        log-responses: true
+
+      embedding-model: #向量模型
+        base-url: https://dashscope.aliyuncs.com/compatible-mode/v1
+        api-key: ${API-KEY}
+        model-name: text-embedding-v3
+        log-requests: true
+        log-responses: true
+
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    host: localhost
+    port: 3306
+    database: tfxyplus
+    username: root
+    password: 12345
+
+  alioss:
+    endpoint: oss-cn-beijing.aliyuncs.com
+    access-key-id: ${tfxy.alioss.access-key-id}
+    access-key-secret: ${tfxy.alioss.access-key-secret}
+    bucket-name: java-ai-emp01
+
+  redis: # 修正自定义redis配置的层级（原data嵌套错误）
+    host: localhost
+    port: 6379
+    password: 123456
+    database: 10

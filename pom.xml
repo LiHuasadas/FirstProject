@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <version>3.5.0</version>
+    </parent>
+
+    <groupId>com.tfxyplus</groupId>
+    <artifactId>tfxyplus</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+    <packaging>pom</packaging>
+
+    <modules>
+        <module>tfxy-server</module>
+        <module>tfxy-pojo</module>
+        <module>tfxy-common</module>
+    </modules>
+
+    <name>tfxyplus</name>
+    <description>tfxyplus</description>
+
+    <properties>
+        <hutool>5.7.17</hutool>
+
+        <redisson>3.13.6</redisson>
+        <commons.pool2>2.8.1</commons.pool2>
+        <commons.lang>2.6</commons.lang>
+
+        <fastjson>1.2.76</fastjson>
+        <druid>1.2.1</druid>
+
+        <aliyun.sdk.oss>3.10.2</aliyun.sdk.oss>
+        <knife4j>3.0.3</knife4j>
+        <aspectj>1.9.4</aspectj>
+        <jjwt>0.9.1</jjwt>
+        <jaxb-api>2.3.1</jaxb-api>
+        <poi>3.16</poi>
+
+        <lombok>1.18.20</lombok>
+        <mybatis-plus>3.5.3.1</mybatis-plus>
+        <sql>8.4.0</sql>
+        <redsisSerch>1.0.1-beta6</redsisSerch>
+        <pdf>1.8.0-beta15</pdf>
+        <langChain4j-easy-rag>1.0.1-beta6</langChain4j-easy-rag>
+        <redis>3.5.0</redis>
+        <webflux>3.5.0</webflux>
+        <langchain4j-reactor>1.0.1-beta6</langchain4j-reactor>
+        <AiService>1.0.1-beta6</AiService>
+        <langChina4j>1.0.1-beta6</langChina4j>
+    </properties>
+
+
+    <dependencyManagement>
+        <dependencies>
+
+            <!-- Hutool 工具类库，提供大量常用工具方法（如日期、加密、集合等），简化开发 -->
+            <dependency>
+                <groupId>cn.hutool</groupId>
+                <artifactId>hutool-all</artifactId>
+                <version>${hutool}</version>
+            </dependency>
+
+            <!-- Redisson 分布式锁框架，基于 Redis 实现分布式锁、分布式集合等高级功能 -->
+            <dependency>
+                <groupId>org.redisson</groupId>
+                <artifactId>redisson</artifactId>
+                <version>${redisson}</version>
+            </dependency>
+
+            <!-- Apache Commons Pool2 连接池，用于 Redis 连接池管理 -->
+            <dependency>
+                <groupId>org.apache.commons</groupId>
+                <artifactId>commons-pool2</artifactId>
+                <version>${commons.pool2}</version>
+            </dependency>
+
+            <!-- Apache Commons Lang：通用工具类库，提供字符串、集合等常用操作 -->
+            <dependency>
+                <groupId>commons-lang</groupId>
+                <artifactId>commons-lang</artifactId>
+                <version>${commons.lang}</version>
+            </dependency>
+
+            <!-- FastJSON：阿里巴巴JSON处理工具，用于JSON序列化/反序列化 -->
+            <dependency>
+                <groupId>com.alibaba</groupId>
+                <artifactId>fastjson</artifactId>
+                <version>${fastjson}</version>
+            </dependency>
+
+            <!-- Druid 数据库连接池：阿里巴巴开源连接池，支持监控、防SQL注入等功能 -->
+            <dependency>
+                <groupId>com.alibaba</groupId>
+                <artifactId>druid-spring-boot-starter</artifactId>
+                <version>${druid}</version>
+            </dependency>
+
+            <!-- Knife4j：基于 Swagger 的 API 文档生成工具，支持国产化增强 -->
+            <dependency>
+                <groupId>com.github.xiaoymin</groupId>
+                <artifactId>knife4j-spring-boot-starter</artifactId>
+                <version>${knife4j}</version>
+            </dependency>
+
+            <!-- AspectJ 相关依赖：AOP 切面编程支持 -->
+            <dependency>
+                <groupId>org.aspectj</groupId>
+                <artifactId>aspectjrt</artifactId> <!-- AspectJ 运行时依赖 -->
+                <version>${aspectj}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.aspectj</groupId>
+                <artifactId>aspectjweaver</artifactId> <!-- AspectJ 织入器，用于编译期/运行期织入切面 -->
+                <version>${aspectj}</version>
+            </dependency>
+
+            <!-- JJWT：Java JWT 工具，用于生成和解析 JSON Web Token（身份认证） -->
+            <dependency>
+                <groupId>io.jsonwebtoken</groupId>
+                <artifactId>jjwt</artifactId>
+                <version>${jjwt}</version>
+            </dependency>
+
+            <!-- 阿里云 OSS SDK：用于操作阿里云对象存储服务（文件上传下载等） -->
+            <dependency>
+                <groupId>com.aliyun.oss</groupId>
+                <artifactId>aliyun-sdk-oss</artifactId>
+                <version>${aliyun.sdk.oss}</version>
+            </dependency>
+
+            <!-- JAXB API：XML 绑定 API，部分第三方库（如阿里云OSS）依赖此包 -->
+            <dependency>
+                <groupId>javax.xml.bind</groupId>
+                <artifactId>jaxb-api</artifactId>
+                <version>${jaxb-api}</version>
+            </dependency>
+
+            <!-- Apache POI：Excel 文档处理工具 -->
+            <dependency>
+                <groupId>org.apache.poi</groupId>
+                <artifactId>poi</artifactId> <!-- 处理 .xls 格式 -->
+                <version>${poi}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.apache.poi</groupId>
+                <artifactId>poi-ooxml</artifactId> <!-- 处理 .xlsx 格式 -->
+                <version>${poi}</version> <!-- 与 poi 保持版本一致，避免兼容性问题 -->
+            </dependency>
+
+
+            <!--langChain4j相关依赖-->
+            <!--引入lombok依赖-->
+            <dependency>
+                <groupId>org.projectlombok</groupId>
+                <artifactId>lombok</artifactId>
+                <version>${lombok}</version>
+            </dependency>
+            <!--引入mybatis依赖-->
+            <!--引入mybatis-plus依赖 替换 mybatis依赖-->
+            <dependency>
+                <groupId>com.baomidou</groupId>
+                <artifactId>mybatis-plus-boot-starter</artifactId>
+                <version>${mybatis-plus}</version>
+            </dependency>
+<!--            <dependency>-->
+<!--                <groupId>org.mybatis.spring.boot</groupId>-->
+<!--                <artifactId>mybatis-spring-boot-starter</artifactId>-->
+<!--                <version>${mybatis}</version>-->
+<!--            </dependency>-->
+
+            <!--引入sql依赖-->
+            <dependency>
+                <groupId>com.mysql</groupId>
+                <artifactId>mysql-connector-j</artifactId>
+                <version>${sql}</version>
+            </dependency>
+            <!--redisSearch存储向量数据-->
+            <dependency>
+                <groupId>dev.langchain4j</groupId>
+                <artifactId>langchain4j-community-redis-spring-boot-starter</artifactId>
+                <version>${redsisSerch}</version>
+            </dependency>
+
+            <!--解析pdf格式文件-->
+            <dependency>
+                <groupId>dev.langchain4j</groupId>
+                <artifactId>langchain4j-document-parser-apache-pdfbox</artifactId>
+                <version>${pdf}</version>
+            </dependency>
+
+            <!--引入langChain4j-easy-rag 简易向量数据库和向量模型-->
+            <dependency>
+                <groupId>dev.langchain4j</groupId>
+                <artifactId>langchain4j-easy-rag</artifactId>
+                <version>${langChain4j-easy-rag}</version>
+            </dependency>
+
+            <!--引入Redis依赖-->
+            <dependency>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-starter-data-redis</artifactId>
+                <version>${redis}</version>
+            </dependency>
+
+            <!--引入流式调用依赖-->
+            <dependency>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-starter-webflux</artifactId>
+                <version>${webflux}</version>
+            </dependency>
+            <dependency>
+                <groupId>dev.langchain4j</groupId>
+                <artifactId>langchain4j-reactor</artifactId>
+                <version>${langchain4j-reactor}</version>
+            </dependency>
+
+            <!--引入AiServices相关依赖-->
+            <dependency>
+                <groupId>dev.langchain4j</groupId>
+                <artifactId>langchain4j-spring-boot-starter</artifactId>
+                <version>${AiService}</version>
+            </dependency>
+
+            <!--langChina4j起步依赖-->
+            <dependency>
+                <groupId>dev.langchain4j</groupId>
+                <artifactId>langchain4j-open-ai-spring-boot-starter</artifactId>
+                <version>${langChina4j}</version>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+
+
+</project>
