@@ -10,7 +10,7 @@ import org.springframework.stereotype.Component;
 public class JwtProperties {
 
     /**
-     * 学生端生成Jwt令牌的相关配置
+     * 管理端生成Jwt令牌的相关配置
      */
     private String adminSecretKey;
     private long adminTtl;

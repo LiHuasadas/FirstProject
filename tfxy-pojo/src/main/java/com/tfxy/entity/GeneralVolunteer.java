@@ -5,8 +5,9 @@ import com.baomidou.mybatisplus.annotation.IdType;
 import java.time.LocalDateTime;
 import com.baomidou.mybatisplus.annotation.TableId;
 import java.io.Serializable;
-import io.swagger.annotations.ApiModel;
-import io.swagger.annotations.ApiModelProperty;
+
+import com.fasterxml.jackson.annotation.JsonFormat;
+import io.swagger.v3.oas.annotations.media.Schema;
 import lombok.Data;
 import lombok.EqualsAndHashCode;
 import lombok.experimental.Accessors;
@@ -23,35 +24,37 @@ import lombok.experimental.Accessors;
 @EqualsAndHashCode(callSuper = false)
 @Accessors(chain = true)
 @TableName("general_volunteer")
-@ApiModel(value="GeneralVolunteer对象", description="日常义工表（招募人数大于50），与义工是一对一关系")
+@Schema(name = "GeneralVolunteer对象", description = "日常义工表（招募人数大于50）")
 public class GeneralVolunteer implements Serializable {
 
     private static final long serialVersionUID = 1L;
 
-    @ApiModelProperty(value = "关联的义工的id")
-    @TableId(value = "volunteer_id", type = IdType.AUTO)
+    @Schema(description = "关联的义工的id", example = "1")
+    @TableId(value = "volunteer_id", type = IdType.INPUT)
     private Long volunteerId;
 
-    @ApiModelProperty(value = "库存")
+    @Schema(description = "剩余名额", example = "100")
     private Integer stock;
 
-    @ApiModelProperty(value = "开始时间")
+    @Schema(description = "开始时间", example = "2025-12-01 09:00:00")
     private LocalDateTime beginTime;
 
-    @ApiModelProperty(value = "结束时间")
+    @Schema(description = "结束时间", example = "2025-12-31 18:00:00")
+    @JsonFormat(pattern = "yyyy-MM-dd HH:mm:ss", timezone = "GMT+8")
     private LocalDateTime endTime;
 
-    @ApiModelProperty(value = "订单创建时间")
+    @Schema(description = "订单创建时间", example = "2025-11-30 10:00:00")
+    @JsonFormat(pattern = "yyyy-MM-dd HH:mm:ss", timezone = "GMT+8")
     private LocalDateTime createTime;
 
-    @ApiModelProperty(value = "订单更新时间")
+    @Schema(description = "订单更新时间", example = "2025-11-30 11:00:00")
+    @JsonFormat(pattern = "yyyy-MM-dd HH:mm:ss", timezone = "GMT+8")
     private LocalDateTime updateTime;
 
-    @ApiModelProperty(value = "订单创建人")
+    @Schema(description = "订单创建人", example = "1")
     private Long createUser;
 
-    @ApiModelProperty(value = "订单修改人")
+    @Schema(description = "订单修改人", example = "1")
     private Long updateUser;
-
 
 }

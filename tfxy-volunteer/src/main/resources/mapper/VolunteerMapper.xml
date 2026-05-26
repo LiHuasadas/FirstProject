@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.tfxy.mapper.VolunteerMapper">
+
+    <update id="editVolunteer">
+        update volunteer
+        <set>
+            <if test="title != null and title != ''">title = #{title},</if>
+            <if test="subTitle != null">sub_title = #{subTitle},</if>
+            <if test="rules != null">rules = #{rules},</if>
+            <if test="rulesBegintime != null">rules_beginTime = #{rulesBegintime},</if>
+            <if test="rulesEndtime != null">rules_endTime = #{rulesEndtime},</if>
+            <if test="volunteerValue != null">volunteer_value = #{volunteerValue},</if>
+            <if test="type != null">`type` = #{type},</if>
+            <if test="volunteerImages != null">volunteer_images = #{volunteerImages},</if>
+            <if test="updateTime != null">update_time = #{updateTime},</if>
+            <if test="updateUser != null">update_user = #{updateUser},</if>
+        </set>
+        where id = #{id}
+    </update>
+
+
+    <select id="queryPageOrderAndStudent" resultType="com.tfxy.vo.OrderAndUserVO">
+        SELECT
+        vo.user_id AS userId,
+        vo.volunteer_id AS volunteerId,
+        vo.status AS volunteerStatus,
+        vo.create_time AS createTime,
+        vo.use_time AS useTime,
+        vo.refund_time AS refundTime,
+        vo.update_time AS updateTime,
+
+        u.id_number AS idNumber,
+        u.name AS name,
+        u.sex AS sex,
+        u.phone AS phone,
+        u.status AS userStatus,
+
+        us.school_id AS schoolId,
+
+        s.school_name AS schoolName,
+        s.campus AS campus,
+        s.college AS college,
+        s.counselor AS counselor,
+        s.education AS education,
+        s.grade AS grade,
+        s.class_name AS className
+        FROM volunteer_order vo
+        LEFT JOIN user u ON vo.user_id = u.id
+        LEFT JOIN user_school us ON u.id_number = us.id_number
+        LEFT JOIN school s ON us.school_id = s.id
+        <where>
+            vo.volunteer_id = #{query.volunteerId}
+
+            <if test="query.name != null and query.name != ''">
+                AND u.name LIKE CONCAT('%', #{query.name}, '%')
+            </if>
+            <if test="query.sex != null and query.sex != ''">
+                AND u.sex = #{query.sex}
+            </if>
+            <if test="query.userStatus != null">
+                AND u.status = #{query.userStatus.value}
+            </if>
+
+            <if test="query.campus != null and query.campus != ''">
+                AND s.campus LIKE CONCAT('%', #{query.campus}, '%')
+            </if>
+            <if test="query.college != null and query.college != ''">
+                AND s.college LIKE CONCAT('%', #{query.college}, '%')
+            </if>
+            <if test="query.education != null and query.education != ''">
+                AND s.education = #{query.education}
+            </if>
+            <if test="query.grade != null and query.grade != ''">
+                AND s.grade = #{query.grade}
+            </if>
+            <if test="query.volunteerStatus != null">
+                AND vo.status = #{query.volunteerStatus.value}
+            </if>
+            <if test="query.useTime != null">
+                AND vo.use_time &lt;= #{query.useTime}
+            </if>
+            <if test="query.refundTime != null">
+                AND vo.refund_time &lt;= #{query.refundTime}
+            </if>
+        </where>
+        ORDER BY vo.create_time DESC
+    </select>
+
+
+    <!-- 查询语句 -->
+    <select id="queryAllOrderById" resultType="com.tfxy.vo.BusinessDataVO2">
+        SELECT
+        vo.volunteer_id AS volunteerId,
+        vo.status,
+        vo.create_time AS createOrder,
+        vo.use_time AS useTime,
+        vo.refund_time AS refundTime,
+        vo.user_id AS userId,
+
+        u.id,
+        u.name,
+        u.sex,
+        u.id_number AS idNumber,
+
+        us.school_id AS schoolId,
+
+        s.campus,
+        s.college,
+        s.counselor,
+        s.education,
+        s.class_name AS className,
+        s.grade
+
+        FROM volunteer_order vo
+        LEFT JOIN user u ON vo.user_id = u.id
+        LEFT JOIN user_school us ON u.id_number = us.id_number
+        LEFT JOIN school s ON us.school_id = s.id
+        WHERE 1 = 1
+        <if test="volunteerIds != null and volunteerIds.size() > 0">
+            AND vo.volunteer_id IN
+            <foreach collection="volunteerIds" item="volunteerId"
+                     open="(" separator="," close=")" index="index">
+                #{volunteerId}
+            </foreach>
+        </if>
+        ORDER BY vo.create_time DESC
+    </select>
+
+
+    <select id="sumByMap" resultType="java.lang.Double">
+        select count(*) from volunteer_order
+        <where>
+            <if test="status != null">
+                and status = #{status}
+            </if>
+            <if test="begin != null">
+                and create_time &gt;= #{begin}
+            </if>
+            <if test="end != null">
+                and create_time &lt;= #{end}
+            </if>
+        </where>
+    </select>
+
+    <select id="countByMap" resultType="java.lang.Integer" parameterType="java.util.Map">
+        select count(id) from user
+        <where>
+            <if test="begin != null">
+                and create_time &gt;= #{begin}
+            </if>
+            <if test="end != null">
+                and create_time &lt;= #{end}
+            </if>
+        </where>
+    </select>
+
+</mapper>

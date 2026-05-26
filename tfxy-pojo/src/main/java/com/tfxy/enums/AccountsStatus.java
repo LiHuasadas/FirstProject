@@ -24,4 +24,14 @@ public enum AccountsStatus {
         this.value = value;
         this.desc = desc;
     }
+
+    // 可以添加一个静态方法用于根据value获取枚举
+    public static AccountsStatus of(int value) {
+        for (AccountsStatus Status : AccountsStatus.values()) {
+            if (Status.value == value) {
+                return Status;
+            }
+        }
+        throw new IllegalArgumentException("未知的志愿者状态值: " + value);
+    }
 }

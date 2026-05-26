@@ -3,67 +3,63 @@ package com.tfxy.entity;
 import com.baomidou.mybatisplus.annotation.TableName;
 import com.baomidou.mybatisplus.annotation.IdType;
 import com.baomidou.mybatisplus.annotation.TableId;
+import com.baomidou.mybatisplus.annotation.TableField;
+import com.baomidou.mybatisplus.annotation.FieldFill;
 import java.time.LocalDateTime;
 import java.io.Serializable;
-import io.swagger.annotations.ApiModel;
-import io.swagger.annotations.ApiModelProperty;
+
+import com.fasterxml.jackson.annotation.JsonFormat;
+import io.swagger.v3.oas.annotations.media.Schema;
 import lombok.Data;
 import lombok.EqualsAndHashCode;
 import lombok.experimental.Accessors;
 
-/**
- * <p>
- * 学校信息
- * </p>
- *
- * @author author
- * @since 2025-11-30
- */
 @Data
 @EqualsAndHashCode(callSuper = false)
 @Accessors(chain = true)
 @TableName("school")
-@ApiModel(value="School对象", description="学校信息")
+@Schema(name = "School对象", description = "学校班级信息")
 public class School implements Serializable {
 
     private static final long serialVersionUID = 1L;
 
-    @ApiModelProperty(value = "主键")
+    @Schema(description = "主键", example = "1")
     @TableId(value = "id", type = IdType.AUTO)
     private Long id;
 
-    @ApiModelProperty(value = "学校名称")
+    @Schema(description = "学校名称", example = "清华大学")
     private String schoolName;
 
-    @ApiModelProperty(value = "所在校区")
+    @Schema(description = "所在校区", example = "海淀校区")
     private String campus;
 
-    @ApiModelProperty(value = "学院名称")
+    @Schema(description = "学院名称", example = "计算机科学与技术学院")
     private String college;
 
-    @ApiModelProperty(value = "辅导员名称")
+    @Schema(description = "辅导员名称", example = "李老师")
     private String counselor;
 
-    @ApiModelProperty(value = "学历层次，例如：本科、专科")
+    @Schema(description = "学历层次，例如：本科、专科", example = "本科")
     private String education;
 
-    @ApiModelProperty(value = "所在年级，例如：2023")
+    @Schema(description = "所在年级，例如：2023", example = "2023")
     private String grade;
 
-    @ApiModelProperty(value = "所在班级，例如：计算机科学与技术05班")
+    @Schema(description = "所在班级，例如：计算机科学与技术05班", example = "计算机科学与技术05班")
     private String className;
 
-    @ApiModelProperty(value = "学校信息创建时间")
+    @Schema(description = "学校信息创建时间", example = "2025-11-30 10:00:00")
+    @JsonFormat(pattern = "yyyy-MM-dd HH:mm:ss", timezone = "GMT+8")
     private LocalDateTime createTime;
 
-    @ApiModelProperty(value = "学校信息更新时间")
+    @Schema(description = "学校信息更新时间", example = "2025-11-30 11:00:00")
+    @JsonFormat(pattern = "yyyy-MM-dd HH:mm:ss", timezone = "GMT+8")
     private LocalDateTime updateTime;
 
-    @ApiModelProperty(value = "学校信息创建人")
+    @Schema(description = "学校信息创建人", example = "1")
     private Long createUser;
 
-    @ApiModelProperty(value = "学校信息修改人")
+    @Schema(description = "学校信息修改人", example = "1")
     private Long updateUser;
-
 
 }

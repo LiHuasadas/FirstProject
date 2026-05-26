@@ -29,7 +29,6 @@ public class AutoFillAspect {
     @Pointcut("execution(* com.tfxy.mapper.*.*(..)) && @annotation(com.tfxy.annotation.AutoFill)")
     public void autoFillPointCut(){}
 
-
     /**
      * 前置通知
      */

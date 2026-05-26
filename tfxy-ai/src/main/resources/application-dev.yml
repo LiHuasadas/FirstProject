@@ -1,0 +1,45 @@
+tfxy:
+  langchain4j: #代码开发环境配置
+    community:
+      redis:
+        host: 192.168.150.101
+        port: 6378
+
+    open-ai:
+      chat-model: #大模型
+        api-key: ${API-KEY}
+        base-url: https://dashscope.aliyuncs.com/compatible-mode/v1
+        model-name: qwen-plus
+        log-requests: true
+        log-responses: true
+
+      streaming-chat-model: #流式调用
+        api-key: ${API-KEY}
+        base-url: https://dashscope.aliyuncs.com/compatible-mode/v1
+        model-name: qwen-plus
+        log-requests: true
+        log-responses: true
+
+      embedding-model: #向量模型
+        base-url: https://dashscope.aliyuncs.com/compatible-mode/v1
+        api-key: ${API-KEY}
+        model-name: text-embedding-v3
+        log-requests: true
+        log-responses: true
+
+#  datasource:
+#    driver-class-name: com.mysql.cj.jdbc.Driver
+#    host: localhost
+#    port: 3306
+#    database: tfxyplus
+#    username: root
+#    password: 12345
+
+  cloud:
+    nacos:
+      discovery:
+        server-addr: 192.168.150.101:8848 # nacos地址
+
+#  redis:
+#    host: 192.168.150.101
+#    port: 6378

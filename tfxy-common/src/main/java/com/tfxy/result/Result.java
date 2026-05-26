@@ -1,12 +1,16 @@
 package com.tfxy.result;
 
-import io.swagger.annotations.ApiModel;
+import io.swagger.v3.oas.annotations.media.Schema;
+import lombok.AllArgsConstructor;
 import lombok.Data;
+import lombok.NoArgsConstructor;
 
 import java.io.Serializable;
 
 @Data
-@ApiModel(description = "通用返回结果")
+@NoArgsConstructor
+@AllArgsConstructor
+@Schema(description = "通用返回结果")
 public class Result<T> implements Serializable {//实现Serializable接口 为了支持对象的序列化与反序列化
 
     private Integer code; //编码，1，成功。0和其它数字为失败

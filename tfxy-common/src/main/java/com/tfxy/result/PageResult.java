@@ -2,8 +2,7 @@ package com.tfxy.result;
 
 import cn.hutool.core.bean.BeanUtil;
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
-import com.baomidou.mybatisplus.extension.plugins.pagination.PageDTO;
-import io.swagger.annotations.ApiModel;
+import io.swagger.v3.oas.annotations.media.Schema;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
@@ -16,7 +15,7 @@ import java.util.stream.Collectors;
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
-@ApiModel(description = "分页查询结果")
+@Schema(description = "分页查询结果")
 public class PageResult<V> {
 
     private Long total;
@@ -33,7 +32,6 @@ public class PageResult<V> {
     public static <V, P> PageResult<V> empty(Page<P> p){
         return new PageResult<>(p.getTotal(), p.getPages(), Collections.emptyList());
     }
-
     /**
      * 将MybatisPlus分页结果转为 VO分页结果
      * @param p MybatisPlus的分页结果
@@ -54,7 +52,6 @@ public class PageResult<V> {
         // 3.封装返回
         return new PageResult<>(p.getTotal(), p.getPages(), vos);
     }
-
     /**
      * 将MybatisPlus分页结果转为 VO分页结果，允许用户自定义PO到VO的转换方式
      * @param p MybatisPlus的分页结果

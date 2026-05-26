@@ -6,7 +6,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>3.5.0</version>
+        <version>3.3.8</version>
     </parent>
 
     <groupId>com.tfxyplus</groupId>
@@ -18,30 +18,59 @@
         <module>tfxy-server</module>
         <module>tfxy-pojo</module>
         <module>tfxy-common</module>
+        <module>tfxy-ai</module>
+        <module>tfxy-api</module>
+        <module>tfxy-user</module>
+        <module>tfxy-getaway</module>
+        <module>tfxy-volunteer</module>
     </modules>
 
     <name>tfxyplus</name>
     <description>tfxyplus</description>
 
-    <properties>
-        <hutool>5.7.17</hutool>
+    <repositories>
+        <!-- Spring仓库（优先） -->
+        <repository>
+            <id>spring-milestones</id>
+            <url>https://repo.spring.io/milestone</url>
+        </repository>
+        <!-- 阿里云Maven仓库（国内优先） -->
+        <repository>
+            <id>aliyunmaven</id>
+            <url>https://maven.aliyun.com/repository/public</url>
+        </repository>
+        <repository>
+            <id>jitpack.io</id>
+            <url>https://jitpack.io</url>
+        </repository>
+    </repositories>
 
-        <redisson>3.13.6</redisson>
-        <commons.pool2>2.8.1</commons.pool2>
+    <properties>
+
+        <spring-cloud.version>2023.0.3</spring-cloud.version>
+        <spring-cloud-alibaba.version>2023.0.1.2</spring-cloud-alibaba.version>
+
+        <hutool>5.7.17</hutool>
+        <redisson>3.25.0</redisson>
+        <commons.pool2>2.12.0</commons.pool2>
         <commons.lang>2.6</commons.lang>
 
         <fastjson>1.2.76</fastjson>
         <druid>1.2.1</druid>
 
         <aliyun.sdk.oss>3.10.2</aliyun.sdk.oss>
-        <knife4j>3.0.3</knife4j>
+<!--        <knife4j>3.0.3</knife4j>-->
+        <webmvc-ui>2.6.0</webmvc-ui>
+        <starter-web>3.3.8</starter-web>
         <aspectj>1.9.4</aspectj>
         <jjwt>0.9.1</jjwt>
         <jaxb-api>2.3.1</jaxb-api>
         <poi>3.16</poi>
 
-        <lombok>1.18.20</lombok>
-        <mybatis-plus>3.5.3.1</mybatis-plus>
+        <lombok>1.18.30</lombok>
+        <mybatis>3.0.4</mybatis>
+        <mybatis-plus>3.5.5</mybatis-plus>
+<!--        <mybatis>3.0.3</mybatis>   -->
         <sql>8.4.0</sql>
         <redsisSerch>1.0.1-beta6</redsisSerch>
         <pdf>1.8.0-beta15</pdf>
@@ -56,6 +85,24 @@
 
     <dependencyManagement>
         <dependencies>
+
+            <!-- Spring Cloud 依赖管理 -->
+            <dependency>
+                <groupId>org.springframework.cloud</groupId>
+                <artifactId>spring-cloud-dependencies</artifactId>
+                <version>${spring-cloud.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+
+            <!-- Spring Cloud Alibaba 依赖管理 -->
+            <dependency>
+                <groupId>com.alibaba.cloud</groupId>
+                <artifactId>spring-cloud-alibaba-dependencies</artifactId>
+                <version>${spring-cloud-alibaba.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
 
             <!-- Hutool 工具类库，提供大量常用工具方法（如日期、加密、集合等），简化开发 -->
             <dependency>
@@ -100,10 +147,20 @@
             </dependency>
 
             <!-- Knife4j：基于 Swagger 的 API 文档生成工具，支持国产化增强 -->
+<!--            <dependency>-->
+<!--                <groupId>com.github.xiaoymin</groupId>-->
+<!--                <artifactId>knife4j-spring-boot-starter</artifactId>-->
+<!--                <version>${knife4j}</version>-->
+<!--            </dependency>-->
             <dependency>
-                <groupId>com.github.xiaoymin</groupId>
-                <artifactId>knife4j-spring-boot-starter</artifactId>
-                <version>${knife4j}</version>
+                <groupId>org.springdoc</groupId>
+                <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+                <version>${webmvc-ui}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-starter-web</artifactId>
+                <version>${starter-web}</version>
             </dependency>
 
             <!-- AspectJ 相关依赖：AOP 切面编程支持 -->
@@ -160,7 +217,12 @@
                 <version>${lombok}</version>
             </dependency>
             <!--引入mybatis依赖-->
-            <!--引入mybatis-plus依赖 替换 mybatis依赖-->
+            <dependency>
+                <groupId>org.mybatis</groupId>
+                <artifactId>mybatis-spring</artifactId>
+                <version>${mybatis}</version>
+            </dependency>
+            <!--引入mybatis-plus依赖-->
             <dependency>
                 <groupId>com.baomidou</groupId>
                 <artifactId>mybatis-plus-boot-starter</artifactId>
@@ -233,6 +295,5 @@
             </dependency>
         </dependencies>
     </dependencyManagement>
-
 
 </project>

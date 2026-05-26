@@ -1,0 +1,57 @@
+server:
+  port: 8080
+
+spring:
+
+  jackson:
+    date-format: yyyy-MM-dd HH:mm
+    time-zone: GMT+8
+
+  application:
+    name: gateway
+#  main:
+#    web-application-type: reactive
+  cloud:
+    nacos:
+      server-addr: nacos #192.168.150.101:8848
+
+    gateway:
+      routes:
+        - id: volunteer
+          uri: lb://volunteer-service
+          predicates:
+              - Path=/volunteer/**
+        - id: ai # 路由规则id，自定义，唯一
+          uri: lb://ai-service # 路由的目标服务，lb代表负载均衡，会从注册中心拉取服务列表
+          predicates: # 路由断言，判断当前请求是否符合当前规则，符合则路由到目标服务
+            - Path=/chat/** # 这里是以请求路径作为判断规则
+        - id: admin
+          uri: lb://admin-service
+          predicates:
+            - Path=/admin/**,/school/**
+        - id: user
+          uri: lb://user-service
+          predicates:
+            - Path=/user/**
+tfxy:
+  auth:
+    excludePaths: # 无需登录校验的路径
+      - /admin/login
+      - /admin/register
+      - /user/login
+      - /user/register
+      - /admin/upload
+      - /user/upload
+      - /volunteer/upload
+  jwt:
+    # 设置jwt签名加密时使用的秘钥
+    admin-secret-key: itcast
+    # 设置jwt过期时间
+    admin-ttl: 7200000
+    # 设置前端传递过来的令牌名称
+    #    admin-token-name: authentication
+    admin-token-name: token
+
+    user-secret-key: itheima
+    user-ttl: 7200000
+    user-token-name: authentication

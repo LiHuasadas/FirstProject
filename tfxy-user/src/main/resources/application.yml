@@ -1,0 +1,78 @@
+server:
+  port: 8083
+
+spring:
+  profiles:
+    active: local
+  application:
+    name: user-service
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: GMT+8
+
+  main:
+    allow-circular-references: true
+  datasource:
+      driver-class-name: ${tfxy.datasource.driver-class-name}
+      url: jdbc:mysql://${tfxy.datasource.host}:${tfxy.datasource.port}/${tfxy.datasource.database}?serverTimezone=Asia/Shanghai&useUnicode=true&characterEncoding=utf-8&zeroDateTimeBehavior=convertToNull&useSSL=false&allowPublicKeyRetrieval=true
+      username: ${tfxy.datasource.username}
+      password: ${tfxy.datasource.password}
+  # Redis正确配置：通用前缀为spring.data.redis
+  data:
+    redis:
+      host: ${tfxy.redis.host}
+      port: ${tfxy.redis.port}
+      password: ${tfxy.redis.password}
+      database: ${tfxy.redis.database}
+  cloud:
+    nacos:
+      discovery:
+        server-addr: ${tfxy.cloud.nacos.discovery.server-addr} # nacos地址
+        register-enabled: true
+
+mybatis-plus:
+  #mapper配置文件
+  mapper-locations: classpath*:/mapper/**/*.xml  # Mapper.xml文件地址，当前这个是默认值。
+  type-aliases-package: com.tfxy.entity
+  configuration:
+    #开启驼峰命名
+    map-underscore-to-camel-case: true
+    #枚举类型处理器
+    default-enum-type-handler: com.baomidou.mybatisplus.core.handlers.MybatisEnumTypeHandler
+
+logging:
+  level:
+    com:
+      tfxy:
+        mapper: debug
+        service: info
+        controller: info
+
+tfxy:
+  jwt:
+    # 设置jwt签名加密时使用的秘钥
+    admin-secret-key: itcast
+    # 设置jwt过期时间
+    admin-ttl: 7200000
+    # 设置前端传递过来的令牌名称
+    #    admin-token-name: authentication
+    admin-token-name: token
+
+    user-secret-key: itheima
+    user-ttl: 7200000
+    user-token-name: authentication
+
+  alioss:
+    endpoint: ${tfxy.alioss.endpoint}
+    access-key-id: ${tfxy.alioss.access-key-id}
+    access-key-secret: ${tfxy.alioss.access-key-secret}
+    bucket-name: ${tfxy.alioss.bucket-name}
+
+springdoc:
+  api-docs:
+    enabled: true # 开启OpenApi接口
+    path: /v3/api-docs
+  swagger-ui:
+    enabled: true # 开启swagger界面，依赖OpenApi，需要OpenApi同时开启
+    path: /swagger-ui.html
+

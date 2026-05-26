@@ -1,0 +1,35 @@
+1.查询义工功能,需要返回的参数
+    VolunteerVO
+    返回的义工参数具体的格式类型和变量名称的中文意思
+        @Schema(description = "主键", example = "1")
+        private Long id;
+        @Schema(description = "义工标题")
+        private String title;
+        @Schema(description = "义工图片")
+        private String volunteerImages;
+        @Schema(description = "内容描述")
+        private String subTitle;
+        @Schema(description = "招募时间段")
+        private String rules;
+        @Schema(description = "义工进行时间" 格式为yyyy-MM-dd HH:mm")
+        private LocalDateTime rulesBegintime;
+        @Schema(description = "义工结束时间" 格式为yyyy-MM-dd HH:mm")
+        private LocalDateTime rulesEndtime;
+        @Schema(description = "本次义工获取的服务时长")
+        private Integer volunteerValue;
+        @Schema(description = "义工类型（0-日常义工；1-热门义工）")
+        private VolunteerType type;
+        @Schema(description = "义工状态（1-上架；2-下架；3-过期）")
+        private VolunteerStatus status;
+        @Schema(description = "义工创建时间")
+        private LocalDateTime createTime;
+        @Schema(description = "义工更新时间")
+        private LocalDateTime updateTime;
+        @Schema(description = "义工创始人", example = "1")
+        private Long createUser;
+        @Schema(description = "义工修改人", example = "1")
+        private Long updateUser;
+
+
+
+

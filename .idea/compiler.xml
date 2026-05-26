@@ -2,13 +2,19 @@
 <project version="4">
   <component name="CompilerConfiguration">
     <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
       <profile name="Maven default annotation processors profile" enabled="true">
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
-        <module name="tfxy-common" />
-        <module name="tfxy-server" />
         <module name="tfxy-pojo" />
+        <module name="tfxy-ai" />
+        <module name="tfxy-user" />
+        <module name="tfxy-volunteer" />
+        <module name="tfxy-common" />
+        <module name="tfxy-api" />
+        <module name="tfxy-server" />
+        <module name="tfxy-getaway" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel target="21">
@@ -17,9 +23,15 @@
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="tfxy-ai" options="-parameters" />
+      <module name="tfxy-api" options="-parameters" />
       <module name="tfxy-common" options="-parameters" />
+      <module name="tfxy-getaway" options="-parameters" />
       <module name="tfxy-pojo" options="-parameters" />
       <module name="tfxy-server" options="-parameters" />
+      <module name="tfxy-user" options="-parameters" />
+      <module name="tfxy-volunteer" options="-parameters" />
+      <module name="tfxyplus" options="" />
       <module name="tfxyplus-server" options="-parameters" />
     </option>
   </component>

@@ -1,13 +1,18 @@
 server:
-  port: 8080
+  port: 8082
 
 spring:
   profiles:
     active: local
+  application:
+    name: admin-service
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: GMT+8
+
   main:
     allow-circular-references: true
   datasource:
-    druid:
       driver-class-name: ${tfxy.datasource.driver-class-name}
       url: jdbc:mysql://${tfxy.datasource.host}:${tfxy.datasource.port}/${tfxy.datasource.database}?serverTimezone=Asia/Shanghai&useUnicode=true&characterEncoding=utf-8&zeroDateTimeBehavior=convertToNull&useSSL=false&allowPublicKeyRetrieval=true
       username: ${tfxy.datasource.username}
@@ -19,10 +24,15 @@ spring:
       port: ${tfxy.redis.port}
       password: ${tfxy.redis.password}
       database: ${tfxy.redis.database}
+  cloud:
+    nacos:
+      discovery:
+        server-addr: ${tfxy.cloud.nacos.discovery.server-addr} # nacos地址
+        register-enabled: true
 
 mybatis-plus:
   #mapper配置文件
-  mapper-locations: classpath:mapper/*.xml
+  mapper-locations: classpath*:/mapper/**/*.xml  # Mapper.xml文件地址，当前这个是默认值。
   type-aliases-package: com.tfxy.entity
   configuration:
     #开启驼峰命名
@@ -37,7 +47,6 @@ logging:
         mapper: debug
         service: info
         controller: info
-
 tfxy:
   jwt:
     # 设置jwt签名加密时使用的秘钥
@@ -45,42 +54,23 @@ tfxy:
     # 设置jwt过期时间
     admin-ttl: 7200000
     # 设置前端传递过来的令牌名称
+    #    admin-token-name: authentication
     admin-token-name: token
 
     user-secret-key: itheima
     user-ttl: 7200000
     user-token-name: authentication
-
   alioss:
     endpoint: ${tfxy.alioss.endpoint}
     access-key-id: ${tfxy.alioss.access-key-id}
     access-key-secret: ${tfxy.alioss.access-key-secret}
     bucket-name: ${tfxy.alioss.bucket-name}
 
-langchain4j:
-  community:
-    redis:
-      host: ${tfxy.langchain4j.community.redis.host}
-      port: ${tfxy.langchain4j.community.redis.port}
+springdoc:
+  api-docs:
+    enabled: true # 开启OpenApi接口
+    path: /v3/api-docs
+  swagger-ui:
+    enabled: true # 开启swagger界面，依赖OpenApi，需要OpenApi同时开启
+    path: /swagger-ui.html
 
-  open-ai:
-    chat-model: #大模型
-      api-key: ${tfxy.langchain4j.open-ai.chat-model.api-key}
-      base-url: ${tfxy.langchain4j.open-ai.chat-model.base-url}
-      model-name: ${tfxy.langchain4j.open-ai.chat-model.model-name}
-      log-requests: ${tfxy.langchain4j.open-ai.chat-model.log-requests}
-      log-responses: ${tfxy.langchain4j.open-ai.chat-model.log-responses}
-
-    streaming-chat-model: #流式调用
-      api-key: ${tfxy.langchain4j.open-ai.streaming-chat-model.api-key}
-      base-url: ${tfxy.langchain4j.open-ai.streaming-chat-model.base-url}
-      model-name: ${tfxy.langchain4j.open-ai.streaming-chat-model.model-name}
-      log-requests: ${tfxy.langchain4j.open-ai.streaming-chat-model.log-requests}
-      log-responses: ${tfxy.langchain4j.open-ai.streaming-chat-model.log-responses}
-
-    embedding-model:  #向量模型
-      api-key: ${tfxy.langchain4j.open-ai.embedding-model.api-key}
-      base-url: ${tfxy.langchain4j.open-ai.embedding-model.base-url}
-      model-name: ${tfxy.langchain4j.open-ai.embedding-model.model-name}
-      log-requests: ${tfxy.langchain4j.open-ai.embedding-model.log-requests}
-      log-responses: ${tfxy.langchain4j.open-ai.embedding-model.log-responses}

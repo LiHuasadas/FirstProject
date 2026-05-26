@@ -20,9 +20,17 @@
     <dependencies>
 
         <!-- Knife4j：基于 Swagger 的 API 文档生成工具，支持国产化增强 -->
+<!--        <dependency>-->
+<!--            <groupId>com.github.xiaoymin</groupId>-->
+<!--            <artifactId>knife4j-spring-boot-starter</artifactId>-->
+<!--        </dependency>-->
         <dependency>
-            <groupId>com.github.xiaoymin</groupId>
-            <artifactId>knife4j-spring-boot-starter</artifactId>
+            <groupId>org.springdoc</groupId>
+            <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
         </dependency>
 
         <!--引入lombok依赖-->
@@ -31,7 +39,12 @@
             <artifactId>lombok</artifactId>
         </dependency>
         <!--引入mybatis依赖-->
-        <!--引入mybatis-plus依赖 替换 mybatis依赖-->
+        <!--引入mybatis依赖-->
+        <dependency>
+            <groupId>org.mybatis</groupId>
+            <artifactId>mybatis-spring</artifactId>
+        </dependency>
+        <!--引入mybatis-plus依赖-->
         <dependency>
             <groupId>com.baomidou</groupId>
             <artifactId>mybatis-plus-boot-starter</artifactId>
@@ -55,24 +68,6 @@
             <scope>test</scope> <!-- 仅在测试环境生效 -->
         </dependency>
 
-        <!-- Spring Boot Web启动器：集成Spring MVC和内嵌Tomcat，支持Web开发（Controller、REST接口等） -->
-        <dependency>
-            <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-web</artifactId>
-            <scope>compile</scope> <!-- 编译和运行时生效（默认可不写） -->
-        </dependency>
-        <dependency>
-            <groupId>com.baomidou</groupId>
-            <artifactId>mybatis-plus-extension</artifactId>
-            <version>3.5.3.1</version>
-            <scope>compile</scope>
-        </dependency>
-        <dependency>
-            <groupId>com.tfxy</groupId>
-            <artifactId>tfxy-common</artifactId>
-            <version>0.0.1-SNAPSHOT</version>
-            <scope>compile</scope>
-        </dependency>
         <dependency>
             <groupId>com.tfxy</groupId>
             <artifactId>tfxy-common</artifactId>
@@ -81,4 +76,7 @@
         </dependency>
     </dependencies>
 
+    <build>
+        <finalName>app</finalName>
+    </build>
 </project>

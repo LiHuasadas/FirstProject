@@ -4,7 +4,162 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="67529c36-f97f-42fe-aaa6-5f96eb7e74ed" name="Changes" comment="" />
+    <list default="true" id="67529c36-f97f-42fe-aaa6-5f96eb7e74ed" name="Changes" comment="tfxyplus初始代码">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-ai/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-ai/src/main/java/com/tfxy/TfxyAiApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-ai/src/main/java/com/tfxy/service/ReservationService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-ai/src/main/java/com/tfxy/service/impl/ReservationServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-ai/src/main/java/com/tfxy/tools/ReservationTool.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-ai/src/main/resources/Demosystem.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-ai/src/main/resources/Testsystem.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-ai/src/main/resources/application-dev.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-ai/src/main/resources/application-local.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-ai/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-ai/src/main/resources/content/volunteer.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-ai/src/main/resources/system.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-api/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-api/src/main/java/com/tfxy/api/client/AdminClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-api/src/main/java/com/tfxy/api/client/UserClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-api/src/main/java/com/tfxy/api/client/VolunteerClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-api/src/main/java/com/tfxy/api/config/DefaultFeignConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-api/src/main/java/com/tfxy/api/config/JacksonConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-common/src/main/java/com/tfxy/config/WebMvcConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-common/src/main/java/com/tfxy/interceptor/JwtTokenInterceptor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-common/src/main/java/com/tfxy/util/EnumConvertUtil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-common/src/main/java/com/tfxy/util/EnumValueDesc.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-common/src/main/resources/META-INF/spring.factories" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-getaway/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-getaway/src/main/java/com/tfxy/config/AuthProperties.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-getaway/src/main/java/com/tfxy/config/JwtProperties.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-getaway/src/main/java/com/tfxy/constant/JwtClaimsConstant.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-getaway/src/main/java/com/tfxy/constant/MessageConstant.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-getaway/src/main/java/com/tfxy/util/JwtUtil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-getaway/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/dto/QuestionFromDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/dto/ReplyDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/query/ExportPageQuery.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/query/OrderAndUserQuery.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/query/QuestionAdminPageQuery.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/query/QuestionPageQuery.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/query/ReplyPageQuery.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/query/SchoolQuery.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/vo/OrderAndUserVO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/vo/QuestionAdminVO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/vo/QuestionVO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/vo/ReplyVO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/vo/SchoolVO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/vo/UserAndSchoolVO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/vo/UserAndVolunteerVO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-server/src/main/java/com/tfxy/controller/AdminController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-server/src/main/java/com/tfxy/controller/CommonController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-server/src/main/java/com/tfxy/controller/SchoolController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-server/src/main/resources/application-dev.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-user/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-user/src/main/java/com/tfxy/TfxyUserApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-user/src/main/java/com/tfxy/aspect/AutoFillAspect.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-user/src/main/java/com/tfxy/controller/CommonController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-user/src/main/java/com/tfxy/controller/UserController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-user/src/main/java/com/tfxy/mapper/UserMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-user/src/main/java/com/tfxy/service/IUserService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-user/src/main/java/com/tfxy/service/impl/UserServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-user/src/main/resources/application-dev.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-user/src/main/resources/application-local.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-user/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/TfxyVolunteerApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/aspect/AutoFillAspect.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/controller/CommonController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/controller/InteractionQuestionAdminController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/controller/ReportController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/controller/VolunteerController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/mapper/GeneralVolunteerMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/mapper/SeckillVolunteerMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/mapper/VolunteerMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/mapper/VolunteerOrderMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/IGeneralVolunteerService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/ISeckillVolunteerService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/IVolunteerOrderService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/IVolunteerService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/ReportService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/CreateVolunteerOrderService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/GeneralVolunteerServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/ReportServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/SeckillVolunteerServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/VolunteerOrderServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/VolunteerServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/resources/application-dev.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/resources/application-local.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/resources/mapper/GeneralVolunteerMapper.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/resources/mapper/SeckillVolunteerMapper.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/resources/mapper/VolunteerMapper.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/resources/mapper/VolunteerOrderMapper.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/resources/seckill.lua" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/resources/template/volunteerData.xlsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/jarRepositories.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-common/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-common/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-common/src/main/java/com/tfxy/constant/JwtClaimsConstant.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-common/src/main/java/com/tfxy/constant/JwtClaimsConstant.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-common/src/main/java/com/tfxy/constant/MessageConstant.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-common/src/main/java/com/tfxy/constant/MessageConstant.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-common/src/main/java/com/tfxy/context/BaseContext.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-common/src/main/java/com/tfxy/context/BaseContext.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-common/src/main/java/com/tfxy/json/JacksonObjectMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-common/src/main/java/com/tfxy/json/JacksonObjectMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-common/src/main/java/com/tfxy/properties/JwtProperties.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-common/src/main/java/com/tfxy/properties/JwtProperties.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-common/src/main/java/com/tfxy/result/PageQuery.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-common/src/main/java/com/tfxy/result/PageQuery.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-common/src/main/java/com/tfxy/result/PageResult.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-common/src/main/java/com/tfxy/result/PageResult.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-common/src/main/java/com/tfxy/result/Result.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-common/src/main/java/com/tfxy/result/Result.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-common/src/main/java/com/tfxy/util/JwtUtil.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-common/src/main/java/com/tfxy/util/JwtUtil.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-common/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-common/src/main/resources/static/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-ai/src/main/resources/static/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-pojo/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-pojo/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/dto/AdminFromDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/dto/AdminFromDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/dto/AdminLoginDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/dto/AdminLoginDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/dto/AllTypeVolunteerInfoDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/dto/AllTypeVolunteerInfoDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/dto/SchoolFromDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/dto/SchoolFromDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/dto/VolunteerFromDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/dto/VolunteerFromDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/entity/Admin.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/entity/Admin.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/entity/GeneralVolunteer.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/entity/GeneralVolunteer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/entity/School.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/entity/School.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/entity/SeckillVolunteer.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/entity/SeckillVolunteer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/entity/User.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/entity/User.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/entity/UserSchool.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/entity/UserSchool.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/entity/Volunteer.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/entity/Volunteer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/entity/VolunteerOrder.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/entity/VolunteerOrder.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/enums/AccountsStatus.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/enums/AccountsStatus.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/enums/OrderStatus.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/enums/OrderStatus.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/enums/VolunteerStatus.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/enums/VolunteerStatus.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/enums/VolunteerType.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/enums/VolunteerType.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/query/VolunteerQuery.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/query/VolunteerQuery.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/vo/AdminLoginVO.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/vo/AdminLoginVO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/vo/AllTypeVolunteerInfoVo.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/vo/AllTypeVolunteerInfoVo.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/vo/BusinessDataVO.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/vo/BusinessDataVO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/vo/BusinessDataVO2.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/vo/BusinessDataVO2.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/vo/VolunteerVO.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-pojo/src/main/java/com/tfxy/vo/VolunteerVO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-pojo/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-pojo/src/main/resources/static/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-server/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-server/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-server/src/main/java/com/tfxy/TfxyServerApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-server/src/main/java/com/tfxy/TfxyServerApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-server/src/main/java/com/tfxy/annotation/AutoFill.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-common/src/main/java/com/tfxy/annotation/AutoFill.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-server/src/main/java/com/tfxy/aspect/AutoFillAspect.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-server/src/main/java/com/tfxy/aspect/AutoFillAspect.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-server/src/main/java/com/tfxy/config/CommonConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-ai/src/main/java/com/tfxy/config/CommonConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-server/src/main/java/com/tfxy/config/MybatisConfig.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-server/src/main/java/com/tfxy/config/OssConfiguration.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-server/src/main/java/com/tfxy/config/WebMvcConfiguration.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-server/src/main/java/com/tfxy/controller/admin/AdminController.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/controller/VolunteerOrderController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-server/src/main/java/com/tfxy/controller/chatcontroller/ChatController.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-ai/src/main/java/com/tfxy/contorller/ChatController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-server/src/main/java/com/tfxy/interceptor/JwtTokenAdminInterceptor.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-server/src/main/java/com/tfxy/interceptor/JwtTokenUserInterceptor.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-server/src/main/java/com/tfxy/mapper/AdminMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-server/src/main/java/com/tfxy/mapper/AdminMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-server/src/main/java/com/tfxy/repositroy/RedisChatMemoryStore.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-ai/src/main/java/com/tfxy/repositroy/RedisChatMemoryStore.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-server/src/main/java/com/tfxy/service/ConsultantService.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-ai/src/main/java/com/tfxy/service/ConsultantService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-server/src/main/java/com/tfxy/service/IAdminService.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-server/src/main/java/com/tfxy/service/IAdminService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-server/src/main/java/com/tfxy/service/impl/AdminServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-server/src/main/java/com/tfxy/service/impl/AdminServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-server/src/main/resources/application-local.yml" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-server/src/main/resources/application-local.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tfxy-server/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/tfxy-server/src/main/resources/application.yml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -14,9 +169,9 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="AnnotationType" />
-        <option value="Interface" />
         <option value="package-info" />
         <option value="Enum" />
+        <option value="Interface" />
         <option value="Class" />
       </list>
     </option>
@@ -24,6 +179,10 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
   <component name="MavenImportPreferences">
     <option name="generalSettings">
       <MavenGeneralSettings>
@@ -36,6 +195,10 @@
   </component>
   <component name="MavenRunner">
     <option name="jreName" value="21" />
+    <option name="skipTests" value="true" />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
   </component>
   <component name="ProjectCodeStyleSettingsMigration">
     <option name="version" value="2" />
@@ -47,50 +210,119 @@
   <component name="ProjectViewState">
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
-    "Maven.tfxyplus [clean].executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "master",
-    "jdk.selected.JAVA_MODULE": "17",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "E:/Java-code-springboot/tfxyplus/tfxy-pojo/src/main/java/com/tfxy/vo",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.0",
-    "settings.editor.selected.configurable": "reference.projectsettings.compiler.javacompiler",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.tfxy-ai [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.tfxy-server [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.tfxyplus [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.tfxyplus [package].executor&quot;: &quot;Run&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;Spring Boot.GetawayApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.TfxyAiApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.TfxyServerApplication (1).executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.TfxyServerApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.TfxyUserApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.TfxyVolunteerApplication.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;feature-admin&quot;,
+    &quot;jdk.selected.JAVA_MODULE&quot;: &quot;17&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;E:/JavaCode/NFTurbo/NFTurbo_Server/NFTurbo_Server&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;SDKs&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;run.configurations.included.in.services&quot;: &quot;true&quot;,
+    &quot;service.view.auto.scroll.to.source&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.language.and.region&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mysql&quot;
+    ]
   }
-}]]></component>
+}</component>
+  <component name="ReactorSettings">
+    <option name="notificationShown" value="true" />
+  </component>
   <component name="RecentsManager">
     <key name="CreateClassDialog.RecentsKey">
       <recent name="com.tfxyplus" />
     </key>
     <key name="CopyFile.RECENT_KEYS">
-      <recent name="E:\Java-code-springboot\tfxyplus\tfxy-pojo\src\main\java\com\tfxy\vo" />
-      <recent name="E:\Java-code-springboot\tfxyplus\tfxy-common\src\main\java\com\tfxy\constant" />
-      <recent name="E:\Java-code-springboot\tfxyplus\tfxy-common\src\main\java\com\tfxy\exception" />
-      <recent name="E:\Java-code-springboot\tfxyplus\tfxy-server\src\main\java\com\tfxy\interceptor" />
-      <recent name="E:\Java-code-springboot\tfxyplus\tfxy-common\src\main\java\com\tfxy\util" />
+      <recent name="E:\Java-code-springboot\tfxyplus\tfxy-getaway\src\main\resources" />
+      <recent name="E:\Java-code-springboot\tfxyplus\tfxy-volunteer\src\main\resources\template" />
+      <recent name="E:\Java-code-springboot\tfxyplus\tfxy-volunteer\src\main\resources\mapper" />
+      <recent name="E:\Java-code-springboot\tfxyplus\tfxy-volunteer\src\main\java\com\tfxy" />
+      <recent name="E:\Java-code-springboot\tfxyplus\tfxy-user\src\main\java\com\tfxy" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="E:\Java-code-springboot\tfxyplus\tfxy-common\src\main\resources" />
+      <recent name="E:\Java-code-springboot\tfxyplus\tfxy-ai\src\main\resources\content" />
     </key>
     <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
       <recent name="com.tfxy" />
     </key>
     <key name="CopyClassDialog.RECENTS_KEY">
-      <recent name="com.tfxy.aspect" />
-      <recent name="com.tfxy.annotation" />
+      <recent name="com.tfxy.vo" />
+      <recent name="com.tfxy.query" />
+      <recent name="com.tfxy.controller" />
       <recent name="com.tfxy.constant" />
-      <recent name="com.tfxy.enumeration" />
       <recent name="com.tfxy.config" />
     </key>
   </component>
-  <component name="RunManager">
+  <component name="RunDashboard">
+    <option name="configurationTypes">
+      <set>
+        <option value="Application" />
+        <option value="CompoundRunConfigurationType" />
+        <option value="KtorApplicationConfigurationType" />
+        <option value="MicronautRunConfigurationType" />
+        <option value="QuarkusRunConfigurationType" />
+        <option value="SpringBootApplicationConfigurationType" />
+      </set>
+    </option>
+  </component>
+  <component name="RunManager" selected="Spring Boot.TfxyVolunteerApplication">
+    <configuration name="GetawayApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="tfxy-getaway" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.tfxy.GetawayApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="GetawayApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="tfxy-getaway" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.tfxy.GetawayApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TfxyAiApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="ACTIVE_PROFILES" value="dev" />
+      <module name="tfxy-ai" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.tfxy.TfxyAiApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TfxyServerApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="ACTIVE_PROFILES" value="dev" />
+      <module name="tfxy-server" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.tfxy.TfxyServerApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="TfxyServerApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <module name="tfxy-server" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="com.tfxy.TfxyServerApplication" />
@@ -98,6 +330,29 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="TfxyUserApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="tfxy-user" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.tfxy.TfxyUserApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TfxyVolunteerApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="ACTIVE_PROFILES" value="dev" />
+      <module name="tfxy-volunteer" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.tfxy.TfxyVolunteerApplication" />
+      <option name="VM_PARAMETERS" value="--add-opens java.base/java.util=ALL-UNNAMED" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="Spring Boot.GetawayApplication" />
+      <item itemvalue="Spring Boot.TfxyAiApplication" />
+      <item itemvalue="Spring Boot.TfxyServerApplication" />
+      <item itemvalue="Spring Boot.TfxyUserApplication" />
+      <item itemvalue="Spring Boot.TfxyVolunteerApplication" />
+    </list>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -118,11 +373,330 @@
       <workItem from="1764487275522" duration="2302000" />
       <workItem from="1764489584717" duration="12273000" />
       <workItem from="1764502220288" duration="2195000" />
-      <workItem from="1764506986173" duration="4963000" />
+      <workItem from="1764506986173" duration="5182000" />
+      <workItem from="1764557579775" duration="87000" />
+      <workItem from="1764568191752" duration="15955000" />
+      <workItem from="1764645891957" duration="7295000" />
+      <workItem from="1764654987523" duration="908000" />
+      <workItem from="1764655907721" duration="12384000" />
+      <workItem from="1764672508578" duration="9137000" />
+      <workItem from="1764681684265" duration="748000" />
+      <workItem from="1764682450874" duration="7810000" />
+      <workItem from="1764739268423" duration="1679000" />
+      <workItem from="1764748866169" duration="1302000" />
+      <workItem from="1764756138466" duration="1498000" />
+      <workItem from="1764769403269" duration="13794000" />
+      <workItem from="1764806368801" duration="12436000" />
+      <workItem from="1764825716578" duration="4327000" />
+      <workItem from="1764840364085" duration="11709000" />
+      <workItem from="1764852651186" duration="5533000" />
+      <workItem from="1764858209941" duration="108000" />
+      <workItem from="1764858328019" duration="657000" />
+      <workItem from="1764858997626" duration="540000" />
+      <workItem from="1764859555738" duration="5021000" />
+      <workItem from="1764902232372" duration="12000" />
+      <workItem from="1764902260707" duration="1840000" />
+      <workItem from="1764913622045" duration="27103000" />
+      <workItem from="1764948319039" duration="9535000" />
+      <workItem from="1765259566173" duration="6127000" />
+      <workItem from="1765265720727" duration="7011000" />
+      <workItem from="1765283116915" duration="13383000" />
+      <workItem from="1765297997439" duration="730000" />
+      <workItem from="1765345912220" duration="6593000" />
+      <workItem from="1765353603519" duration="2346000" />
+      <workItem from="1765359339015" duration="2825000" />
+      <workItem from="1765370151934" duration="11986000" />
+      <workItem from="1765416931934" duration="6666000" />
+      <workItem from="1765426944862" duration="11318000" />
+      <workItem from="1765441574095" duration="14754000" />
+      <workItem from="1765462901648" duration="12644000" />
+      <workItem from="1765504914281" duration="8101000" />
+      <workItem from="1765517873743" duration="29053000" />
+      <workItem from="1765553793315" duration="6605000" />
+      <workItem from="1765610256665" duration="9439000" />
+      <workItem from="1765635413340" duration="167000" />
+      <workItem from="1765635606654" duration="214000" />
+      <workItem from="1765636123887" duration="10224000" />
+      <workItem from="1765647522410" duration="143000" />
+      <workItem from="1765648073922" duration="6252000" />
+      <workItem from="1765694153934" duration="14168000" />
+      <workItem from="1765712443588" duration="9003000" />
+      <workItem from="1765732657701" duration="1945000" />
+      <workItem from="1765776772482" duration="6229000" />
+      <workItem from="1765791028659" duration="18142000" />
+      <workItem from="1765864627757" duration="6676000" />
+      <workItem from="1765887186116" duration="50000" />
+      <workItem from="1765889018215" duration="4177000" />
+      <workItem from="1766018493405" duration="2349000" />
+      <workItem from="1766021883591" duration="3382000" />
+      <workItem from="1766060016743" duration="8000" />
+      <workItem from="1766621445036" duration="60000" />
+      <workItem from="1766621523665" duration="1491000" />
+      <workItem from="1766625447608" duration="1265000" />
+      <workItem from="1766989104818" duration="665000" />
+      <workItem from="1767141626470" duration="2606000" />
+      <workItem from="1767485999429" duration="2298000" />
+      <workItem from="1767495098821" duration="785000" />
+      <workItem from="1767507046919" duration="6461000" />
+      <workItem from="1767522012841" duration="2134000" />
+      <workItem from="1767596291561" duration="638000" />
+      <workItem from="1767597159982" duration="417000" />
+      <workItem from="1767597863152" duration="2069000" />
+      <workItem from="1767600887350" duration="3813000" />
+      <workItem from="1767744406534" duration="1975000" />
+      <workItem from="1767836492496" duration="2037000" />
+      <workItem from="1768313238760" duration="755000" />
+      <workItem from="1768316857652" duration="600000" />
+      <workItem from="1768816710337" duration="675000" />
+      <workItem from="1768913425492" duration="1219000" />
+      <workItem from="1769072263286" duration="8991000" />
+      <workItem from="1769090113526" duration="23000" />
+      <workItem from="1778659248375" duration="464000" />
+      <workItem from="1778933398137" duration="57000" />
+      <workItem from="1778938813778" duration="700000" />
     </task>
+    <task id="LOCAL-00001" summary="tfxyplus初始代码">
+      <option name="closed" value="true" />
+      <created>1764512089525</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1764512089525</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="dev" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="A" />
+    <MESSAGE value="tfxyplus初始代码" />
+    <option name="LAST_COMMIT_MESSAGE" value="tfxyplus初始代码" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-common/src/main/java/com/tfxy/interceptor/JwtTokenInterceptor.java</url>
+          <line>47</line>
+          <option name="timeStamp" value="28" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/ReportServiceImpl.java</url>
+          <line>136</line>
+          <option name="timeStamp" value="31" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/ReportServiceImpl.java</url>
+          <line>79</line>
+          <option name="timeStamp" value="41" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/ReportServiceImpl.java</url>
+          <line>95</line>
+          <option name="timeStamp" value="43" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/ReportServiceImpl.java</url>
+          <line>110</line>
+          <option name="timeStamp" value="46" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/VolunteerServiceImpl.java</url>
+          <line>411</line>
+          <option name="timeStamp" value="49" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/VolunteerServiceImpl.java</url>
+          <line>395</line>
+          <option name="timeStamp" value="52" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/InteractionReplyServiceImpl.java</url>
+          <line>101</line>
+          <option name="timeStamp" value="54" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/InteractionReplyServiceImpl.java</url>
+          <line>128</line>
+          <option name="timeStamp" value="55" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/InteractionReplyServiceImpl.java</url>
+          <line>115</line>
+          <option name="timeStamp" value="56" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/InteractionReplyServiceImpl.java</url>
+          <line>122</line>
+          <option name="timeStamp" value="57" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/InteractionReplyServiceImpl.java</url>
+          <line>107</line>
+          <option name="timeStamp" value="58" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/InteractionReplyServiceImpl.java</url>
+          <line>139</line>
+          <option name="timeStamp" value="59" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/InteractionQuestionServiceImpl.java</url>
+          <line>206</line>
+          <option name="timeStamp" value="60" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/InteractionQuestionServiceImpl.java</url>
+          <line>218</line>
+          <option name="timeStamp" value="61" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/InteractionQuestionServiceImpl.java</url>
+          <line>224</line>
+          <option name="timeStamp" value="62" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/InteractionQuestionServiceImpl.java</url>
+          <line>239</line>
+          <option name="timeStamp" value="63" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/InteractionQuestionServiceImpl.java</url>
+          <line>246</line>
+          <option name="timeStamp" value="64" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/InteractionQuestionServiceImpl.java</url>
+          <line>257</line>
+          <option name="timeStamp" value="65" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/InteractionQuestionServiceImpl.java</url>
+          <line>268</line>
+          <option name="timeStamp" value="66" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/VolunteerServiceImpl.java</url>
+          <line>144</line>
+          <option name="timeStamp" value="69" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/VolunteerServiceImpl.java</url>
+          <line>159</line>
+          <option name="timeStamp" value="71" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/InteractionQuestionServiceImpl.java</url>
+          <line>344</line>
+          <option name="timeStamp" value="78" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/InteractionQuestionServiceImpl.java</url>
+          <line>347</line>
+          <option name="timeStamp" value="79" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/InteractionReplyServiceImpl.java</url>
+          <line>54</line>
+          <option name="timeStamp" value="80" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/VolunteerServiceImpl.java</url>
+          <line>222</line>
+          <option name="timeStamp" value="81" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/VolunteerOrderServiceImpl.java</url>
+          <line>292</line>
+          <option name="timeStamp" value="84" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/InteractionQuestionServiceImpl.java</url>
+          <line>293</line>
+          <option name="timeStamp" value="86" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/InteractionQuestionServiceImpl.java</url>
+          <line>302</line>
+          <option name="timeStamp" value="87" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/VolunteerServiceImpl.java</url>
+          <line>210</line>
+          <option name="timeStamp" value="89" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/controller/VolunteerOrderController.java</url>
+          <line>36</line>
+          <option name="timeStamp" value="90" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/VolunteerOrderServiceImpl.java</url>
+          <line>170</line>
+          <option name="timeStamp" value="91" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/VolunteerOrderServiceImpl.java</url>
+          <line>297</line>
+          <option name="timeStamp" value="92" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/InteractionQuestionServiceImpl.java</url>
+          <line>319</line>
+          <option name="timeStamp" value="93" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/tfxy-server/src/main/java/com/tfxy/service/impl/UserSchoolServiceImpl.java</url>
+          <line>36</line>
+          <properties class="com.tfxy.service.impl.UserSchoolServiceImpl" method="joinSchoolClass">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="38" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/tfxy-volunteer/src/main/java/com/tfxy/service/impl/VolunteerOrderServiceImpl.java</url>
+          <line>287</line>
+          <properties class="com.tfxy.service.impl.VolunteerOrderServiceImpl" method="alterMyVolunteerStatus">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="82" />
+        </line-breakpoint>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="java.lang.NullPointerException" package="java.lang" />
+          <option name="timeStamp" value="53" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
   </component>
 </project>

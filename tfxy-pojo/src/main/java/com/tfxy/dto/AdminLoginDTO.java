@@ -1,16 +1,20 @@
 package com.tfxy.dto;
 
-import io.swagger.annotations.ApiModel;
-import io.swagger.annotations.ApiModelProperty;
+import io.swagger.v3.oas.annotations.media.Schema;
+import lombok.AllArgsConstructor;
 import lombok.Data;
+import lombok.NoArgsConstructor;
+
 
 @Data
-@ApiModel(description = "管理员登录DTO")
+@AllArgsConstructor
+@NoArgsConstructor
+@Schema(description = "管理员登录DTO")
 public class AdminLoginDTO {
 
-    @ApiModelProperty("密码")
+    @Schema(description = "密码", example = "Admin@123456")
     private String password;
 
-    @ApiModelProperty("用户名")
+    @Schema(description = "用户名", example = "admin_zhangsan")
     private String username;
 }

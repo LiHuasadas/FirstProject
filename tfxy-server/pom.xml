@@ -17,13 +17,35 @@
     <description>tfxy-server</description>
 
     <dependencies>
+
+        <dependency>
+            <groupId>com.tfxy</groupId>
+            <artifactId>tfxy-api</artifactId>
+            <version>0.0.1-SNAPSHOT</version>
+        </dependency>
+
+        <dependency>
+            <groupId>io.github.openfeign</groupId>
+            <artifactId>feign-jackson</artifactId>
+        </dependency>
+        <!-- Jackson 核心依赖（通常由 WebFlux 自动引入，显式添加更稳妥） -->
+        <dependency>
+            <groupId>com.fasterxml.jackson.core</groupId>
+            <artifactId>jackson-databind</artifactId>
+        </dependency>
+
+        <!--nacos 服务注册发现-->
+        <dependency>
+            <groupId>com.alibaba.cloud</groupId>
+            <artifactId>spring-cloud-starter-alibaba-nacos-discovery</artifactId>
+        </dependency>
+
         <!-- 自定义公共工具模块：项目内通用工具类、常量、异常处理等 -->
         <dependency>
             <groupId>com.tfxy</groupId>
             <artifactId>tfxy-common</artifactId>
             <version>0.0.1-SNAPSHOT</version>
         </dependency>
-
         <!-- 自定义实体类模块：项目内所有数据模型（POJO/DO/DTO等）的统一管理 -->
         <dependency>
             <groupId>com.tfxy</groupId>
@@ -68,9 +90,13 @@
         </dependency>
 
         <!-- Knife4j：基于 Swagger 的 API 文档生成工具，支持国产化增强 -->
+<!--        <dependency>-->
+<!--            <groupId>com.github.xiaoymin</groupId>-->
+<!--            <artifactId>knife4j-spring-boot-starter</artifactId>-->
+<!--        </dependency>-->
         <dependency>
-            <groupId>com.github.xiaoymin</groupId>
-            <artifactId>knife4j-spring-boot-starter</artifactId>
+            <groupId>org.springdoc</groupId>
+            <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
         </dependency>
 
         <!-- AspectJ 相关依赖：AOP 切面编程支持 -->
@@ -111,15 +137,17 @@
             <artifactId>poi-ooxml</artifactId> <!-- 处理 .xlsx 格式 -->
         </dependency>
 
-
-        <!--langChain4j相关依赖-->
         <!--引入lombok依赖-->
         <dependency>
             <groupId>org.projectlombok</groupId>
             <artifactId>lombok</artifactId>
         </dependency>
         <!--引入mybatis依赖-->
-        <!--引入mybatis-plus依赖 替换 mybatis依赖-->
+        <dependency>
+            <groupId>org.mybatis</groupId>
+            <artifactId>mybatis-spring</artifactId>
+        </dependency>
+        <!--引入mybatis-plus依赖-->
         <dependency>
             <groupId>com.baomidou</groupId>
             <artifactId>mybatis-plus-boot-starter</artifactId>
@@ -129,56 +157,11 @@
             <groupId>com.mysql</groupId>
             <artifactId>mysql-connector-j</artifactId>
         </dependency>
-        <!--redisSearch存储向量数据-->
-        <dependency>
-            <groupId>dev.langchain4j</groupId>
-            <artifactId>langchain4j-community-redis-spring-boot-starter</artifactId>
-        </dependency>
-
-        <!--解析pdf格式文件-->
-        <dependency>
-            <groupId>dev.langchain4j</groupId>
-            <artifactId>langchain4j-document-parser-apache-pdfbox</artifactId>
-        </dependency>
-
-        <!--引入langChain4j-easy-rag 简易向量数据库和向量模型-->
-        <dependency>
-            <groupId>dev.langchain4j</groupId>
-            <artifactId>langchain4j-easy-rag</artifactId>
-        </dependency>
 
         <!--引入Redis依赖-->
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-data-redis</artifactId>
-        </dependency>
-
-        <!--引入langChain4j-easy-rag 简易向量数据库和向量模型-->
-        <dependency>
-            <groupId>dev.langchain4j</groupId>
-            <artifactId>langchain4j-easy-rag</artifactId>
-        </dependency>
-
-        <!--引入流式调用依赖-->
-        <dependency>
-            <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-webflux</artifactId>
-        </dependency>
-        <dependency>
-            <groupId>dev.langchain4j</groupId>
-            <artifactId>langchain4j-reactor</artifactId>
-        </dependency>
-
-        <!--引入AiServices相关依赖-->
-        <dependency>
-            <groupId>dev.langchain4j</groupId>
-            <artifactId>langchain4j-spring-boot-starter</artifactId>
-        </dependency>
-
-        <!--langChina4j起步依赖-->
-        <dependency>
-            <groupId>dev.langchain4j</groupId>
-            <artifactId>langchain4j-open-ai-spring-boot-starter</artifactId>
         </dependency>
 
         <!-- Spring Boot 核心启动器：包含Spring核心功能、自动配置等基础依赖 -->
@@ -198,20 +181,13 @@
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-web</artifactId>
-            <scope>compile</scope> <!-- 编译和运行时生效（默认可不写） -->
-        </dependency>
-        <dependency>
-            <groupId>com.tfxy</groupId>
-            <artifactId>tfxy-common</artifactId>
-            <version>0.0.1-SNAPSHOT</version>
-            <scope>compile</scope>
         </dependency>
 
     </dependencies>
 
 
     <build>
-
+        <finalName>app</finalName>
         <plugins>
             <!-- Spring Boot打包插件：用于将项目打包为可执行JAR/WAR -->
             <!-- 功能：整合依赖、设置主类、支持spring-boot:run命令启动项目 -->

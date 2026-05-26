@@ -1,22 +1,27 @@
 package com.tfxy.vo;
 
-import io.swagger.annotations.ApiModel;
-import io.swagger.annotations.ApiModelProperty;
+import io.swagger.v3.oas.annotations.media.Schema;
+import lombok.AllArgsConstructor;
+import lombok.Builder;
 import lombok.Data;
+import lombok.NoArgsConstructor;
 
 @Data
-@ApiModel(description = "管理员登录VO")
+@Builder
+@AllArgsConstructor
+@NoArgsConstructor
+@Schema(description = "管理员登录VO")
 public class AdminLoginVO {
 
-    @ApiModelProperty("主键值")
+    @Schema(description = "主键值", example = "1")
     private Long id;
 
-    @ApiModelProperty("用户名")
+    @Schema(description = "用户名", example = "admin_zhangsan")
     private String userName;
 
-    @ApiModelProperty("姓名")
+    @Schema(description = "姓名", example = "张三")
     private String name;
 
-    @ApiModelProperty("jwt令牌")
+    @Schema(description = "jwt令牌", example = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...")
     private String token;
 }

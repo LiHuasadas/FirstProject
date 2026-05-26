@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.tfxy.mapper.SchoolMapper">
+
+    <select id="queryPageOrderAndStudent" parameterType="com.tfxy.query.SchoolQuery"
+            resultType="com.tfxy.vo.UserAndSchoolVO">
+        SELECT
+        us.school_id AS schoolId,
+        us.id_number AS userId,
+        us.create_time AS createClassTime,
+        us.update_time AS updateClassTime,
+
+        u.id_number AS idNumber,
+        u.name AS name,
+        u.username AS username,
+        u.user_images AS userImages,
+        u.phone AS phone,
+        u.sex AS sex,
+        u.status AS status,
+        u.create_time AS createUserTime,
+        u.update_time AS updateUserTime,
+        u.create_user AS createUser,
+        u.update_user AS updateUser,
+
+        s.school_name AS schoolName,
+        s.campus AS campus,
+        s.college AS college,
+        s.counselor AS counselor,
+        s.education AS education,
+        s.grade AS grade,
+        s.class_name AS className
+        FROM user_school us
+        LEFT JOIN school s ON us.school_id = s.id
+        LEFT JOIN user u ON us.id_number = u.id_number
+        WHERE 1=1
+        <if test="query.schoolId != null">
+            AND us.school_id = #{query.schoolId}
+        </if>
+        <if test="query.schoolName != null and query.schoolName != ''">
+            AND s.school_name LIKE CONCAT('%', #{query.schoolName}, '%')
+        </if>
+        <if test="query.campus != null and query.campus != ''">
+            AND s.campus LIKE CONCAT('%', #{query.campus}, '%')
+        </if>
+        <if test="query.college != null and query.college != ''">
+            AND s.college LIKE CONCAT('%', #{query.college}, '%')
+        </if>
+        <if test="query.counselor != null and query.counselor != ''">
+            AND s.counselor LIKE CONCAT('%', #{query.counselor}, '%')
+        </if>
+        <if test="query.education != null and query.education != ''">
+            AND s.education LIKE CONCAT('%', #{query.education}, '%')
+        </if>
+        <if test="query.grade != null and query.grade != ''">
+            AND s.grade LIKE CONCAT('%', #{query.grade}, '%')
+        </if>
+        <if test="query.className != null and query.className != ''">
+            AND s.class_name LIKE CONCAT('%', #{query.className}, '%')
+        </if>
+        <if test="query.createTime != null">
+            AND s.create_time &lt;= #{query.createTime}
+        </if>
+        <if test="query.updateTime != null">
+            AND s.update_time &lt;= #{query.updateTime}
+        </if>
+        ORDER BY us.create_time DESC
+    </select>
+
+</mapper>

@@ -1,0 +1,36 @@
+tfxy:
+  langchain4j: #docker部署环境配置
+    community:
+      redis:
+        host: redisearch
+        port: 6378
+
+    open-ai:
+      chat-model: #大模型
+        api-key: sk-36ce4104096d4e1f905e3e2d2e4468fe
+        base-url: https://dashscope.aliyuncs.com/compatible-mode/v1
+        model-name: qwen-plus
+        log-requests: true
+        log-responses: true
+
+      streaming-chat-model: #流式调用
+        api-key: sk-36ce4104096d4e1f905e3e2d2e4468fe
+        base-url: https://dashscope.aliyuncs.com/compatible-mode/v1
+        model-name: qwen-plus
+        log-requests: true
+        log-responses: true
+
+      embedding-model: #向量模型
+        base-url: https://dashscope.aliyuncs.com/compatible-mode/v1
+        api-key: sk-36ce4104096d4e1f905e3e2d2e4468fe
+        model-name: text-embedding-v3
+        log-requests: true
+        log-responses: true
+
+  cloud:
+    nacos:
+      discovery:
+        server-addr: nacos # nacos地址
+#  redis:
+#    host: localhost
+#    port: 6378

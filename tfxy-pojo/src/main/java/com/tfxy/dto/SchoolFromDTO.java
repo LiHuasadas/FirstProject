@@ -1,31 +1,32 @@
 package com.tfxy.dto;
 
-import io.swagger.annotations.ApiModel;
-import io.swagger.annotations.ApiModelProperty;
+import io.swagger.v3.oas.annotations.media.Schema;
+import lombok.AllArgsConstructor;
 import lombok.Data;
+import lombok.NoArgsConstructor;
+
 
 @Data
-@ApiModel(description = "新增学校DTO")
+@AllArgsConstructor
+@NoArgsConstructor
+@Schema(description = "新增学校DTO")
 public class SchoolFromDTO {
 
-    @ApiModelProperty(value = "学校名称")
+    @Schema(description = "学校id", example = "1")
+    private Long id;
+
+    @Schema(description = "学校名称", example = "清华大学")
     private String schoolName;
-
-    @ApiModelProperty(value = "所在校区")
+    @Schema(description = "所在校区", example = "海淀校区")
     private String campus;
-
-    @ApiModelProperty(value = "学院名称")
+    @Schema(description = "学院名称", example = "计算机科学与技术学院")
     private String college;
-
-    @ApiModelProperty(value = "辅导员名称")
+    @Schema(description = "辅导员名称", example = "李老师")
     private String counselor;
-
-    @ApiModelProperty(value = "学历层次，例如：本科、专科")
+    @Schema(description = "学历层次，例如：本科、专科", example = "本科")
     private String education;
-
-    @ApiModelProperty(value = "所在年级，例如：2023")
+    @Schema(description = "所在年级，例如：2023", example = "2023")
     private String grade;
-
-    @ApiModelProperty(value = "所在班级，例如：计算机科学与技术05班")
+    @Schema(description = "所在班级，例如：计算机科学与技术05班", example = "计算机科学与技术05班")
     private String className;
 }

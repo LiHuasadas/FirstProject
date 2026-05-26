@@ -1,0 +1,5 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+  com.tfxy.common.config.WebMvcConfig,\
+  com.tfxy.common.config.MybatisConfig,\
+  com.tfxy.common.config.OssConfiguration,\
+  com.tfxy.common.config.SwaggerConfig

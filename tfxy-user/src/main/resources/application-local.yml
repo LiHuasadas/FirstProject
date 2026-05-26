@@ -1,0 +1,25 @@
+tfxy:
+
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    host: mysql
+    port: 3306
+    database: tfxyplus
+    username: root
+    password: 12345
+
+  cloud:
+    nacos:
+      discovery:
+        server-addr: nacos # nacos地址
+
+  alioss:
+    endpoint: oss-cn-beijing.aliyuncs.com
+    access-key-id: ${tfxy.alioss.access-key-id}
+    access-key-secret: ${tfxy.alioss.access-key-secret}
+    bucket-name: java-ai-emp01
+
+  redis: # 修正自定义redis配置的层级（原data嵌套错误）
+    host: redis
+    port: 6379
+    password: 123456
